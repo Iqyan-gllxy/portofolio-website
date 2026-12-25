@@ -1,13 +1,13 @@
 # Iqyan Rosyadi | Digital Business & AI
 
-[Live portfolio](https://iqyan-rosyadi.copperfolio19.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/iamruddin-iqyan-rosyadi/) · [CV](https://iqyan-rosyadi.copperfolio19.chatgpt.site/Profile.pdf) · [Portfolio PDF](https://iqyan-rosyadi.copperfolio19.chatgpt.site/Portofolio-Iqyan.pdf)
+[Live portfolio](https://iqyan-gllxy.github.io/portofolio-website/) · [LinkedIn](https://www.linkedin.com/in/iamruddin-iqyan-rosyadi/) · [CV](https://iqyan-gllxy.github.io/portofolio-website/Profile.pdf) · [Portfolio PDF](https://iqyan-gllxy.github.io/portofolio-website/Portofolio-Iqyan.pdf)
 
 I study Digital Business at Universitas Negeri Surabaya. My work focuses on procurement, business analysis and AI automation.
 
 ## Selected projects
 
 - **Procurement AI assistant** — A prototype that retrieves procedures from 19 documents and links answers to their sources. Correct answers rose from 61 to 85 on a 100-question test set.
-- **[OPTIGRID](https://iqyan-rosyadi.copperfolio19.chatgpt.site/#optigrid)** — A battery storage simulation for North Sumatra with a projected 6.86% reduction in peak demand.
+- **[OPTIGRID](https://iqyan-gllxy.github.io/portofolio-website/#optigrid)** — A battery storage simulation for North Sumatra with a projected 6.86% reduction in peak demand.
 - **FINRECAP** — A receipt scanning and bookkeeping prototype for small businesses.
 
 ## Run locally
