@@ -9,6 +9,7 @@ I study Digital Business at Universitas Negeri Surabaya. My work focuses on proc
 - **Procurement AI assistant** — A prototype that retrieves procedures from 19 documents and links answers to their sources. Correct answers rose from 61 to 85 on a 100-question test set.
 - **[OPTIGRID](https://iqyan-gllxy.github.io/portofolio-website/#optigrid)** — A battery storage simulation for North Sumatra with a projected 6.86% reduction in peak demand.
 - **FINRECAP** — A receipt scanning and bookkeeping prototype for small businesses.
+- **[DocLens](https://github.com/Iqyan-gllxy/DocLens)** — A document auditing tool that checks reports and proposals against your own requirements, compares fields across two files and reviews citations.
 
 ## Run locally
 
