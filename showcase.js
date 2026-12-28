@@ -6,6 +6,7 @@ const designs=[
 ['Sobat Skripsi',39,'Thesis supervision','I mapped the needs of final-year students, designed the sign-in page and demonstrated a local prototype for managing thesis supervision. This was an independent student project outside the official UNESA platform.','','Requirements analysis · December 2025']
 ];
 const other=[
+['DocLens','Document auditing tool','I built a tool that checks reports and proposals against your own requirements, compares fields across two files and reviews citations. It comes as a browser extension, with experimental packages for AI assistants.','December 2026','https://github.com/Iqyan-gllxy/DocLens'],
 ['AeroVise','Air quality monitoring','Our nine-person team built a device that displays temperature, humidity and air quality in real time. I managed the budget, wrote the proposal and prepared the report and presentation.','April–June 2026'],
 ['FeedPaw','IoT and ESP32 simulation','I led a team of five and wrote the software requirements, drew UML diagrams and designed the database. In our simulation, a sensor detects an approaching pet and a servo motor opens the feeder.','April 2026',42],
 ['Cinema Ticketing App','Python and Tkinter','Our desktop app checks booking details, applies weekend rates and discounts, assigns seats, issues tickets and prints a transaction summary.','May–June 2025'],
@@ -30,4 +31,4 @@ function selectDesign(i){
 }
 designs.forEach(([t,n],i)=>{const b=document.createElement('button');b.innerHTML=art(n,t)+'<strong>'+t+'</strong>';b.onclick=()=>selectDesign(i);$('choices').append(b)});
 selectDesign(0);
-other.forEach(([t,k,p,d,n])=>{const row=document.createElement('details');row.innerHTML='<summary><strong>'+t+'</strong><span>'+k+'</span></summary><div>'+(n?'<img alt="Project cover for '+t+'" src="'+n+'.png" loading="lazy">':'')+'<div><b>'+d+'</b><p>'+p+'</p>'+(n===42?proof('Read specifications','1URHmo1bxgwZTsWuNsaOHp4rttantOU8j'):n===27?proof('View proposal','1_cyXuEG66IRabVeQ25xuA5vu2Ev2jTxv'):'')+'</div></div>';$('moreWork').append(row)});
+other.forEach(([t,k,p,d,n])=>{const row=document.createElement('details');row.innerHTML='<summary><strong>'+t+'</strong><span>'+k+'</span></summary><div>'+(typeof n==='number'?'<img alt="Project cover for '+t+'" src="'+n+'.png" loading="lazy">':'')+'<div><b>'+d+'</b><p>'+p+'</p>'+(typeof n==='string'?proof('View on GitHub',n):n===42?proof('Read specifications','1URHmo1bxgwZTsWuNsaOHp4rttantOU8j'):n===27?proof('View proposal','1_cyXuEG66IRabVeQ25xuA5vu2Ev2jTxv'):'')+'</div></div>';$('moreWork').append(row)});
